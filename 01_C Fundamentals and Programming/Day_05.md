@@ -11,7 +11,7 @@ TOPIC: C Programming and Fundamentals
   - main() Function.
   - Header Files.
   - printf() and scanf().
-  - Variables and Constants.
+  - Variables and Constants..
 
 2. Important Concepts:
 
